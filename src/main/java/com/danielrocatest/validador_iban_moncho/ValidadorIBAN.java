@@ -65,7 +65,7 @@ public class ValidadorIBAN {
     }
 
     /**
-     * Calcula el resto de dividir un número muy largo entre 97.
+     * Calcula el resto de dividir entre 97.
      *
      * @param numero el número escrito como texto
      * @return el resto de la división entre 97
